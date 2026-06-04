@@ -1,0 +1,58 @@
+.card {
+  border-radius: 24px;
+  padding: 28px;
+  color: #ffffff;
+  background: linear-gradient(180deg, #0c46f2, #0554f2);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: grid;
+  gap: 18px;
+}
+
+.projectCard {
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.projectCard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow: 0 24px 45px rgba(5, 84, 242, 0.22);
+}
+
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.projectLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.8rem;
+  transition: all 180ms ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.projectLink:hover {
+  background: rgba(255, 255, 255, 0.24);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateX(4px);
+}

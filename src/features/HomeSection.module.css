@@ -1,0 +1,99 @@
+.homeSection {
+  background: #ffffff;
+}
+
+.homeContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+
+  padding: 2rem;
+}
+
+.photoBox {
+  width: 180px;
+  height: 180px;
+  min-width: 160px;
+  border-radius: 50%;
+  background: rgba(59, 130, 246, 0.12);
+  border: 2px solid rgba(59, 130, 246, 0.2);
+  display: grid;
+  place-items: center;
+  color: #1d4ed8;
+  font-size: 0.9rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.photoBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.contentBox {
+  width: 100%;
+}
+
+.name {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  line-height: 1.1;
+  margin: 0 0 8px 0;
+  color: #000000;
+}
+
+.title {
+  font-size: 1.7rem;
+  color: #4c4c4d;
+  margin: 0 0 24px 0;
+  font-weight: 600;
+}
+
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 600px;
+}
+
+.tag {
+  background: #0554f2;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid rgba(5, 84, 242, 0.2);
+}
+
+.ctaWrapper {
+  margin-top: 32px;
+}
+
+@media (min-width: 860px) {
+  .homeContainer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 48px;
+    align-items: flex-start;
+  }
+
+  .photoBox {
+    order: 2;
+    width: 260px;
+    height: 260px;
+    min-width: 200px;
+  }
+
+  .contentBox {
+    order: 1;
+  }
+
+  .name {
+    font-size: clamp(2.4rem, 6vw, 3.2rem);
+  }
+}
