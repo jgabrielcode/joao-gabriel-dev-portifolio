@@ -34,6 +34,6 @@ export const projects = [
       "Google Sheets",
       "GitHub Pages",
     ],
-    link: "https://jgabrielcode.github.io/work_time_logger/src/pages/login/login.html",
+    link: "https://jgabrielcode.github.io/sistema_de_registro_de_ponto/",
   },
 ];
