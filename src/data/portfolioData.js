@@ -22,6 +22,13 @@ export const projects = [
     link: "https://jgabrielcode.github.io/logi-box/",
   },
   {
+    title: "Gerador de senha",
+    description:
+      "Ferramenta para criar senhas seguras e analisar o nível de proteção através da programação.",
+    tags: ["React", "CSS", "Lógica de programação", "Git", "GitHub", "Vercel"],
+    link: "https://joao-gabriel-dev-portifolio.vercel.app/",
+  },
+  {
     title: "Sistema de Registro de Ponto",
     description:
       "Projeto pensado para substituir registros manuais de ponto utilizados por um familiar. O sistema permitirá registrar pontos online e integrar automaticamente os dados ao Google Sheets..",
