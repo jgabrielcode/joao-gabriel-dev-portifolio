@@ -26,7 +26,7 @@ export const projects = [
     description:
       "Ferramenta para criar senhas seguras e analisar o nível de proteção através da programação.",
     tags: ["React", "CSS", "Lógica de programação", "Git", "GitHub", "Vercel"],
-    link: "https://joao-gabriel-dev-portifolio.vercel.app/",
+    link: "https://password-generator-nine-neon.vercel.app/",
   },
   {
     title: "Sistema de Registro de Ponto",
